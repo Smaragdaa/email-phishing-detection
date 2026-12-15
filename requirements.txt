@@ -1,0 +1,12 @@
+ipython>=8.10
+jupyterlab>=3.0
+notebook
+kedro~=1.8.0
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+kedro-viz==12.6.0
+ipykernel
+kedro-datasets==10.0.0
